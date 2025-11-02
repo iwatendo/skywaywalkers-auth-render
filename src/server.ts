@@ -67,8 +67,6 @@ app.post("/authenticate", (req, res) => {
     authToken: calculateAuthTokenForSkyWay(roomName, memberName, iat, 36000)
   };
 
-  console.info(`[${new Date().toISOString()}] Issued token for room "${roomName}", member "${memberName}"`);
-
   return res.json(credential);
 });
 
